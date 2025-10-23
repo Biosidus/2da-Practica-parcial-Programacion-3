@@ -1,0 +1,11 @@
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\2daPracticaParcial.csproj.AssemblyReference.cache
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\_2daPracticaParcial.Form1.resources
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\_2daPracticaParcial.Properties.Resources.resources
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\2daPracticaParcial.csproj.GenerateResource.cache
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\2daPracticaParcial.csproj.CoreCompileInputs.cache
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\bin\Debug\2daPracticaParcial.exe.config
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\bin\Debug\2daPracticaParcial.exe
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\bin\Debug\2daPracticaParcial.pdb
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\2daPracticaParcial.exe
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\2daPracticaParcial.pdb
+C:\Users\emili\Desktop\Prog3 C# .NET\2daPracticaParcial\obj\Debug\2daPracticaParcial.exe.config
